@@ -1,6 +1,6 @@
 # 🚀 StreamVault-Cloud-Recorder
 
-[![Open In Colab](https://img.shields.io/badge/Run_on_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/lakshan/StreamVault-Cloud-Recorder/blob/main/Live_Stream_Recorder.ipynb)
+[![Open In Colab](https://img.shields.io/badge/Run_on_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/lakshan-bandara/StreamVault/blob/main/Live_Stream_Recorder.ipynb)
 [![WhatsApp Connect](https://img.shields.io/badge/Connect_on_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94768855659)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](file:///LICENSE)
 
